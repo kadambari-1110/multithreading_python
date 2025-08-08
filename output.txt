@@ -1,0 +1,32 @@
+
+
+[1, 'Alice', 'alice@example.com'] inserted in User
+[10, '', 'jane@example.com'] could not be inserted in User! Invalid name or email!
+[6, 'frank', 'frank@example.com'] inserted in User
+[1, 'Laptop', 1000.0] inserted in Product
+[9, 'Henry', 'henry@example.com'] inserted in User
+[10, 'Earbuds', -50.0] could not be inserted in Product! Invalid Price!
+[6, 'Mouse', 30.0] inserted in Product
+[1, 1, 1, 2] inserted in Order
+[9, 'Gaming Chair', 500.0] inserted in Product
+[8, 8, 8, 0] could not be inserted in Order! Invalid quantity or User ID or Product ID 
+[9, 9, 1, -1] could not be inserted in Order! Invalid quantity or User ID or Product ID
+[10, 10, 11, 2] could not be inserted in Order! Invalid quantity or User ID or Product ID
+[3, 3, 3, 5] inserted in Order
+[3, 'charlie', 'charlie@example.com'] inserted in User
+[5, 'Keyboard', 50.0] inserted in Product
+[2, 2, 2, 1] inserted in Order
+[8, 'Alice', 'alice@example.com'] inserted in User
+[5, 'Eve', 'eve@example.com'] inserted in User
+[3, 'Headphones', 150.0] inserted in Product
+[5, 5, 5, 3] inserted in Order
+[7, 'Laptop', 1000.0] inserted in Product
+[7, 7, 7, 2] inserted in Order
+[7, 'Grace', 'grace@example.com'] inserted in User
+[4, 'Monitor', 300.0] inserted in Product
+[6, 6, 6, 4] inserted in Order
+[4, 'David', 'david@example.com'] inserted in User
+[2, 'Bob', 'bob@example.com'] inserted in User
+[4, 4, 4, 1] inserted in Order
+[2, 'Smartphones', 700.0] inserted in Product
+[8, 'Smartwatch', 250.0] inserted in Product
