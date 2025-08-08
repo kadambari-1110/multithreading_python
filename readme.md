@@ -18,7 +18,6 @@
 
 ## Project Structure 
 
-    ├── venv              # Python Virtual Environment
     ├── main.py           # Main script: models, validations, threading
     ├── users.db          # SQLite DB for users (auto-created)
     ├── products.db       # SQLite DB for products (auto-created)
@@ -43,11 +42,6 @@
     - 'quantity' should not be negative
 
 ## Run the Project
-
-### Activate Virtual Environment
-
-    ```bash
-    venv/Scripts/activate
 
 ### Install Dependencies
 

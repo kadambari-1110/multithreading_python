@@ -32,7 +32,7 @@ def reset_db():
     for db_file in ["users.db", "products.db", "orders.db"]:
         if os.path.exists(db_file):
             os.remove(db_file)
-            
+
 reset_db()
 
 Base.metadata.create_all(users)
